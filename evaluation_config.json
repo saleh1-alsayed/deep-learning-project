@@ -1,0 +1,20 @@
+{
+  "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tensorflow": "2.22.0",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "threshold": 0.5,
+  "precision": "float32",
+  "inference_batch": 1,
+  "threads_intra": 1,
+  "threads_inter": 1,
+  "warmup_calls": 30,
+  "timed_calls": 1000,
+  "latency": "Median model call including synchronized numpy output; preprocessed tensor input",
+  "size": "Standalone uncompiled Keras file, decimal MB",
+  "std": "sample, across training seeds"
+}

@@ -1,0 +1,9 @@
+/data/
+/models/
+*.npz
+*.joblib
+*.keras
+*.zip
+.venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,5 @@
+Local previous release archive matched: 50 entries
+Raw sampled rows: 233450 exact repeats: 8642 unique: 224808
+PASS raw features disjoint before scaling; train-only scaler reproduced; all mapped arrays match.
+Test rows matching training after scaling: 145
+Test rows matching training or validation after scaling: 179

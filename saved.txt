@@ -1,0 +1,16 @@
+train rows 157365 unique scaled rows 156983
+val rows 33721 unique scaled rows 33700
+test rows 33722 unique scaled rows 33705
+Exact shared standardized feature vectors train val 162
+Exact shared standardized feature vectors train test 143
+Exact shared standardized feature vectors val test 39
+PASS M0_seed42 validation + test + export
+PASS M0_seed123 validation + test + export
+PASS M0_seed2026 validation + test + export
+PASS M1_seed42 validation + test + export
+PASS M1_seed123 validation + test + export
+PASS M1_seed2026 validation + test + export
+PASS M2_seed42 validation + test + export
+PASS M2_seed123 validation + test + export
+PASS M2_seed2026 validation + test + export
+PASS summary and ablation

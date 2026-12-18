@@ -1,0 +1,21 @@
+{
+  "seed": 2026,
+  "tensorflow": "2.22.0",
+  "epochs": 20,
+  "split": "validation",
+  "threshold": 0.5,
+  "parameters": 2049,
+  "accuracy": 0.9923786364579935,
+  "macro_f1": 0.919645737187868,
+  "precision": 0.9963518073754294,
+  "recall": 0.9958371315709511,
+  "fpr": 0.14796547472256474,
+  "fnr": 0.0041628684290489215,
+  "tn": 691,
+  "fp": 120,
+  "fn": 137,
+  "tp": 32773,
+  "teacher": "M1_seed2026",
+  "temperature": 1.0,
+  "teacher_weight": 0.5
+}
